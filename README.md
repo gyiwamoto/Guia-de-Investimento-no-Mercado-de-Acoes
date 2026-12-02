@@ -1,76 +1,77 @@
-# Guia-de-Investimento-no-Mercado-de-A-es
-Guia de Investimento no Mercado de Ações, projeto desenvolvido como parte integrante do curso da DIO sobre uso de Inteligência Artificial, nos conceitos de respostas a perguntas GPT, Auxiliar de Desenvolvimento Copilot ou Agente de Desenvolvimento a quem delegamos e deixamos trabalhar como o notebookLM
-
 # Segundo Cérebro: Guia de Investimento no Mercado de Ações
 
 > *"Quero montar no Gemini Notebook um segundo cérebro sobre um guia de investimento em ações, com fontes confiáveis em vídeo e em texto."*
 
-Este repositório documenta a construção de um **Segundo Cérebro** desenvolvido no **Gemini Notebook**, projetado para atuar como um assistente especialista no mercado de ações. Todo o conhecimento gerado apoia-se exclusivamente em materiais selecionados e verificados, combinando regulação oficial, análise fundamentalista e boas práticas de filtragem de fontes.
+Este repositório documenta a construção de um **Segundo Cérebro** desenvolvido no **Gemini Notebook** (antigo NotebookLM) [1]. O objetivo do projeto é criar um assistente de aprendizado especializado em mercado de ações e finanças pessoais, fundamentado exclusivamente em fontes verificadas em texto e vídeos, garantindo respostas precisas, sem alucinações e com rastreabilidade total [1, 5].
 
 ---
 
 ## 🔗 Link do Bloco de Notas Compartilhado
 
-- 📌 **Acesse o Gemini Notebook aqui**: `[INSIRA_SEU_LINK_AQUI_EX_https://notebooklm.google.com/...]`
-> *Nota: O bloco de notas está configurado como público e não contém dados pessoais ou materiais com restrição de compartilhamento.*
+- 📌 **Gemini Notebook Público**: `[suspicious link removed]`
+> *Confirmação de Privacidade:* O bloco de notas não expõe dados pessoais, senhas ou materiais privados [6, 7].
 
 ---
 
 ## 📚 Fontes Utilizadas e Critérios de Confiabilidade
 
-As fontes foram selecionadas com base em **autoridade técnica**, **oficialidade regulatória** e **transparência metodológica**:
+O segundo cérebro foi alimentado com 10 fontes selecionadas segundo critérios rigorosos de autoridade, oficialidade e transparência metodológica [2, 8]:
 
-1. **Guia CVM do Investidor - Como Funciona a Bolsa de Valores (Portal Gov.br / CVM)**
-   - **Por que confio:** Documento oficial publicado pela Comissão de Valores Mobiliários (CVM), órgão regulador do mercado de capitais no Brasil. Traz a base jurídica e operacional de custódia, liquidação e proteção ao investidor.
-2. **FUNDAMENTALISTA - Ágora Investimentos**
-   - **Por que confio:** Relatório técnico elaborado por equipe profissional de análise de investimentos de uma corretora credenciada, detalhando modelos de *valuation* e demonstrações contábeis.
-3. **Como Investir na Bolsa de Valores e Lucrar com Ações (Daniel Souza / Alta Books)**
-   - **Por que confio:** Livro focado na filosofia de *Value Investing* e construção de patrimônio de longo prazo, baseado nas estratégias de investidores consagrados como Warren Buffett.
-4. **Financeone - E-book - INVESTIDOR INICIANTE**
-   - **Por que confio:** Material educativo voltado ao alinhamento de perfil de risco e conceitos essenciais de educação financeira.
-5. **Como verificar a confiabilidade das fontes na pesquisa escolar (GeraProva)**
-   - **Por que confio:** Guia prático de checagem de fatos e mídia que fundamenta o protocolo de seleção de fontes (autoria, dados primários e confirmação independente).
-6. **Aulas e Palestras em Vídeo (YouTube - B3 Educacional / CVM Oficial)**
-   - **Por que confio:** Vídeos institucionais importados via URL no Gemini Notebook para transcrição e cruzamento de falas de especialistas com os textos oficiais.
+1. **Guia CVM do Investidor - Como Funciona a Bolsa de Valores (Portal Gov.br / CVM)** [9]
+   - *Motivo da Confiança:* Publicação oficial da Comissão de Valores Mobiliários (CVM), autarquia que fiscaliza o mercado de capitais no Brasil [9, 10]. Fornece a base jurídica sobre intermediação, livro de ofertas e liquidação [4, 11].
+2. **FUNDAMENTALISTA (Ágora Investimentos)** [12]
+   - *Motivo da Confiança:* Relatório técnico elaborado por equipe credenciada de análise, detalhando demontrações contábeis, múltiplos de mercado e valuation por fluxo de caixa descontado [12-14].
+3. **Como Investir na Bolsa de Valores e Lucrar com Ações (Daniel Souza / Alta Books)** [15]
+   - *Motivo da Confiança:* Livro focado na filosofia de *Value Investing* e sócio de longo prazo, desmistificando o mercado e orientando a escolha racional de ativos [16-18].
+4. **Financeone - E-book - INVESTIDOR INICIANTE** [19]
+   - *Motivo da Confiança:* Guia educativo para o alinhamento de perfil de risco e visão geral de ativos de renda variável [19].
+5. **Como verificar a confiabilidade das fontes na pesquisa escolar (GeraProva)** [20]
+   - *Motivo da Confiança:* Define o protocolo de checagem crítica (autoria, atualização, evidências e confirmação por fontes independentes) aplicado na curadoria do projeto [2, 8].
+6. **Vídeos do YouTube (Aulas B3 Educacional / CVM Oficial)** [5]
+   - *Motivo da Confiança:* Mídias institucionais importadas via URL, cujas transcrições foram analisadas e cruzadas com os textos oficiais [5].
+7. **Documentações de Portfólio e GitHub (Data Hire Club, Neps Academy, iuricode, Zenodo, DIO)** [1, 21-24]
+   - *Motivo da Confiança:* Guias de boas práticas e letramento digital para estruturação do repositório, documentação do projeto e uso ético de IA [1, 23, 25, 26].
 
 ---
 
 ## 🎯 Diretrizes de Comportamento do Notebook (Prompting)
 
-Para garantir respostas **estritamente fundamentadas** e sem alucinações, o Gemini Notebook foi instruído com as seguintes regras de comportamento:
+Para assegurar a fidelidade às fontes, a IA do bloco de notas opera sob o espaço do chat central e do Estúdio com as seguintes diretrizes [27, 28]:
 
-- **Grounding Estrito**: Responder apenas com base nos fatos explicitamente mencionados nos documentos e vídeos carregados.
-- **Rastreabilidade e Citações**: Toda afirmação precisa indicar a fonte e a passagem exata correspondente através de marcadores `[i]`.
-- **Transparência de Lacunas**: Quando um assunto ou detalhe específico não estiver presente nas fontes, o assistente deve declarar abertamente a ausência e indicar apenas o que as fontes cobrem sobre tópicos correlatos.
-
----
-
-## ❓ Perguntas, Respostas e Citações das Fontes
-
-Abaixo estão exemplos práticos extraídos do chat do Gemini Notebook, demonstrando como o assistente responde com rastreabilidade total:
-
-### Pergunta 1: O que é Análise Fundamentalista e qual o seu objetivo central?
-> **Resposta do Notebook:**
-> A análise fundamentalista tem como objetivo avaliar alternativas de investimento a partir de informações das empresas, conjuntura macroeconômica e panorama setorial [1]. A sua premissa básica é estabelecer o valor justo para uma empresa definindo a sua capacidade de gerar lucros no futuro, respaldando decisões de investimento [1].
-
-### Pergunta 2: Como funciona a intermediação e a liquidação de compra de ações no Brasil?
-> **Resposta do Notebook:**
-> Para negociar ações em bolsa no Brasil, o investidor precisa se cadastrar em um intermediário habilitado (como corretoras ou distribuidoras autorizadas), pois investidores não acessam o sistema diretamente [2]. Após o fechamento do negócio, a liquidação física e financeira para ações ocorre no prazo de dois dias úteis (D+2) através da Clearing da B3 [3].
-
-### Pergunta 3: Quais critérios devem ser observados para confirmar se uma fonte sobre investimentos é confiável?
-> **Resposta do Notebook:**
-> A verificação de confiabilidade exige analisar quem publicou o conteúdo (autoria e experiência), a data de atualização, a presença de evidências/referências verificáveis e a confirmação por outras fontes independentes [4, 5]. Elementos como visual profissional ou apenas o sufixo da URL não garantem veracidade [6].
+- **Grounding Estrito**: A IA responde apenas utilizando o conteúdo das fontes ativas no painel lateral [27, 28].
+- **Citação Obrigatória**: Cada frase contendo fato ou dado deve exibir marcadores de citação `[i]` vinculados aos trechos originais [28].
+- **Declaração de Lacunas**: Quando uma dúvida não estiver coberta pelos arquivos, o assistente declara abertamente a ausência da informação em vez de inventar dados [28].
 
 ---
 
-## 📦 Materiais do Portfólio (Anexos no Repositório)
+## ❓ Evidências de Validação: Perguntas, Respostas e Citações
 
-Os artefatos gerados pelo assistente e as evidências de validação estão salvos nos seguintes caminhos deste repositório:
+Abaixo estão exemplos do chat demonstrando a resposta fundamentada do assistente:
 
-- 📊 **Mapa Mental em PNG**: `./midia/mapa_mental_investimentos.png` *(Síntese visual dos eixos de análise)*
-- 📑 **Apresentação em PDF**: `./midia/slides_guia_bolsa_valores.pdf` *(Apresentação resumida sobre o funcionamento do mercado)*
-- 📸 **Prints do Chat com Citações**: 
-  - `./prints/evidencia_citacao_01.png`
-  - `./prints/evidencia_citacao_02.png`
+### Pergunta 1: Qual é o objetivo principal da Análise Fundamentalista e como ela estabelece o valor de uma empresa?
+> **Resposta do Notebook:**
+> A análise fundamentalista tem o objetivo de avaliar alternativas de investimento a partir do processamento de informações das empresas, conjuntura macroeconômica e panorama setorial [3]. O seu objetivo central é estabelecer o valor justo para uma empresa, respaldando decisões de investimento sob a premissa básica de que esse valor é definido pela capacidade futura da empresa de gerar lucros [3].
+
+### Pergunta 2: Como funciona o processo de liquidação das operações com ações no Brasil?
+> **Resposta do Notebook:**
+> A liquidação física e financeira das operações com ações na B3 é realizada pela Clearing [4]. Esse procedimento ocorre no prazo de dois dias úteis após a negociação, conhecido como D+2 [4]. Ao final desse prazo, as ações ficam disponíveis na conta de custódia do comprador e o dinheiro fica na conta do vendedor [4].
+
+### Pergunta 3: Quais critérios devem ser analisados para verificar se uma fonte de pesquisa na internet é confiável?
+> **Resposta do Notebook:**
+> A verificação de confiabilidade exige analisar a autoria (experiência do autor ou instituição), a data de publicação ou atualização, a presença de evidências/referências e a confirmação dos dados por outras fontes independentes [2, 8]. Apenas um layout bonito ou o uso do domínio `.gov` servem como pistas de procedência, mas não garantem a veracidade sem a checagem do conteúdo [2, 29].
 
 ---
+
+## 📦 Estrutura do Repositório e Artefatos Baixados
+
+Os arquivos gerados no painel Estúdio do Gemini Notebook e as evidências do chat foram salvos no repositório [30, 31]:
+
+```text
+segundo-cerebro-investimentos/
+├── README.md                          # Este documento de apresentação
+├── midia/
+│   ├── mapa_mental_investimentos.png  # Mapa mental exportado do Estúdio
+│   └── slides_guia_investimento.pdf   # Apresentação em PDF gerada no Estúdio
+└── prints/
+    ├── evidencia_citacao_01.png       # Print do chat demonstrando as citações [i]
+    └── evidencia_citacao_02.png       # Print do painel de fontes ativas
